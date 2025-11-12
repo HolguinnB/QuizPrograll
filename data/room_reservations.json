@@ -1,0 +1,41 @@
+[
+  {
+    "reservationCode": "01",
+    "entryDate": "2025-10-28",
+    "departureDate": "2025-10-28",
+    "customerName": "Jose",
+    "roomNumber": "2",
+    "active": false
+  },
+  {
+    "reservationCode": "02",
+    "entryDate": "2025-10-29",
+    "departureDate": "2025-10-31",
+    "customerName": "Nico",
+    "roomNumber": "3",
+    "active": true
+  },
+  {
+    "reservationCode": "03",
+    "entryDate": "2025-10-28",
+    "departureDate": "2025-11-01",
+    "customerName": "Andrea",
+    "roomNumber": "2",
+    "active": true
+  },
+  {
+    "reservationCode": "05",
+    "entryDate": "2025-10-28",
+    "customerName": "Nicolas",
+    "roomNumber": "1",
+    "active": false
+  },
+  {
+    "reservationCode": "06",
+    "entryDate": "2025-11-11",
+    "departureDate": "2025-11-15",
+    "customerName": "Milena",
+    "roomNumber": "6",
+    "active": true
+  }
+]

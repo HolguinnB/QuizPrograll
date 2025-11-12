@@ -1,0 +1,38 @@
+[
+  {
+    "roomNumber": "2",
+    "typeOfRoom": "SUITE_ROOM",
+    "status": "BUSY",
+    "employeeName": "brayan"
+  },
+  {
+    "roomNumber": "1",
+    "typeOfRoom": "DOUBLE_ROOM",
+    "status": "AVAILABLE",
+    "employeeName": "brayan"
+  },
+  {
+    "roomNumber": "3",
+    "typeOfRoom": "SIMPLE_ROOM",
+    "status": "BUSY",
+    "employeeName": "brayan"
+  },
+  {
+    "roomNumber": "4",
+    "typeOfRoom": "SUITE_ROOM",
+    "status": "AVAILABLE",
+    "employeeName": "admin"
+  },
+  {
+    "roomNumber": "5",
+    "typeOfRoom": "SIMPLE_ROOM",
+    "status": "AVAILABLE",
+    "employeeName": "jose"
+  },
+  {
+    "roomNumber": "6",
+    "typeOfRoom": "SUITE_ROOM",
+    "status": "BUSY",
+    "employeeName": "brayan"
+  }
+]
